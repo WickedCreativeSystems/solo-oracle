@@ -281,6 +281,13 @@ class SoloOracleSettingTab extends PluginSettingTab {
 						.addButton((b) => b.setButtonText('Mail my key').onClick(async () => said.setText(await p.mailKey(email))));
 				},
 			},
+			{
+				name: 'More from the same maker',
+				desc: 'DM Screen, Mapsmith Pro, Solo Oracle Pro and Bulkhead, the four paid tools, come together in one bundle on itch.',
+				render: (setting) => {
+					setting.descEl.createDiv().createEl('a', { text: 'The Tabletop Toolkit on itch', href: 'https://bulkhead.bananafest-destiny.com/go/bundle/solo-oracle-settings' });
+				},
+			},
 		];
 	}
 }
