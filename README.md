@@ -110,7 +110,7 @@ The odds, twist focuses, word lists and starter tables were written for this plu
 
 ## Pro
 
-Everything above is free. Solo Oracle Pro is a one-time payment of $6 on itch (https://bananafestdestiny.itch.io/solo-oracle-pro), and it adds:
+Everything above is free. Solo Oracle Pro is a one-time payment of $6 on itch (https://bulkhead.bananafest-destiny.com/go/oracle-pro/solo-oracle), and it adds:
 
 - **A table library.** Run "Open table library" for a side pane with every table in a folder (Tables, or one you pick, or the whole vault). Search by name or by what's in them, roll with a click, and press + to add one to the game you're playing.
 - **Importing.** Run "Import a table" and paste or open a text or CSV file. Numbered lines like `2-6 Rust` become a dice table, columns become a table, and anything else becomes a list. It's saved as a note in the library folder.
