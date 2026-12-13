@@ -6,6 +6,8 @@ A solo TTRPG oracle and GM emulator: play tabletop RPGs alone from a note, with 
 
 **Try it in your browser** before installing: https://bulkhead.bananafest-destiny.com/press/solo-oracle/ runs the real plugin code over a sample note and shows the note's text growing as you play.
 
+Solo Oracle is free. [Solo Oracle Pro](https://bulkhead.bananafest-destiny.com/go/oracle-pro/readme), $6 once on itch, adds a table library, importing tables from text or CSV, tables that roll other tables, and exporting a game as a story (see [Pro](#pro)).
+
 ## Start a game
 
 Click into a note, then run the command **Insert solo block**, or write one yourself:
