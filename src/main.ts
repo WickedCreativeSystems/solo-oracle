@@ -1,4 +1,5 @@
 import { App, ItemView, MarkdownPostProcessorContext, MarkdownRenderChild, MarkdownView, Modal, Notice, Plugin, PluginSettingTab, SettingDefinitionItem, TAbstractFile, TFile, WorkspaceLeaf, requestUrl } from 'obsidian';
+import { price } from './sale';
 import { freePath, importTable } from './import';
 import { story, type Rolls } from './story';
 import { STARTER, STARTER_NOTE, withStarter } from './starter';
@@ -260,7 +261,7 @@ class SoloOracleSettingTab extends PluginSettingTab {
 				name: 'Pro key',
 				desc: 'The address of your itch download page for Solo Oracle Pro, or the key at the end of it. Check asks this plugin\'s server once, and Pro stays on after that, offline too. It is kept in this vault\'s plugin folder.',
 				render: (setting) => {
-					if (!p.pro) setting.descEl.createDiv().createEl('a', { text: 'Get Solo Oracle Pro on itch', href: BUY_FROM('settings') });
+					if (!p.pro) setting.descEl.createDiv().createEl('a', { text: `Get Solo Oracle Pro on itch, ${price()}`, href: BUY_FROM('settings') });
 					const said = setting.descEl.createDiv({ cls: 'solo-oracle-said' });
 					setting
 						.addText((t) => t.setPlaceholder('Download page address or key').setValue(p.settings.key).onChange(async (v) => {
@@ -567,7 +568,7 @@ class Library extends ItemView {
 		if (!this.plugin.pro) {
 			el.createDiv({ cls: 'solo-oracle-label', text: 'Table library' });
 			el.createEl('p', { text: 'The table library comes with Solo Oracle Pro: every table in a folder, to search and roll without adding it to a game first. A Pro key goes in Solo Oracle\'s settings.' });
-			el.createEl('a', { text: 'Get Solo Oracle Pro on itch', href: BUY_FROM('library') });
+			el.createEl('a', { text: `Get Solo Oracle Pro on itch, ${price()}`, href: BUY_FROM('library') });
 			return;
 		}
 		const where = el.createDiv({ cls: 'solo-oracle-row' });
@@ -678,7 +679,7 @@ class ProModal extends Modal {
 		this.setTitle('Solo Oracle Pro');
 		const { contentEl } = this;
 		contentEl.createEl('p', { text: this.why });
-		contentEl.createEl('p', { text: 'Pro is $6 once, on itch. It adds a table library in a side pane, importing tables from text or CSV, tables that roll other tables, and exporting a game as a story. Everything else stays free.' });
+		contentEl.createEl('p', { text: `Pro is ${price()}, on itch. It adds a table library in a side pane, importing tables from text or CSV, tables that roll other tables, and exporting a game as a story. Everything else stays free.` });
 		const a = contentEl.createEl('a', { text: 'Get Solo Oracle Pro', cls: 'so-pro-link' });
 		a.setAttr('href', BUY_FROM(this.where));
 		contentEl.createEl('p', { cls: 'setting-item-description', text: 'Already bought it? Paste your download page\'s address under Pro key in the plugin settings.' });
